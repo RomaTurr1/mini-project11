@@ -1,16 +1,21 @@
-# React + Vite
+# Планировщик поездки (Мини-проект № 11)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Многостраничное React-приложение для планирования поездки: маршрут по суше из Казахстана, прогноз погоды в столице, государственные праздники на даты поездки, расчёт бюджета в тенге, сохранение поездок и обмен ссылкой.
 
-Currently, two official plugins are available:
+## Вариант
+> TODO: Укажите ваш номер в журнале и страну варианта (сейчас по умолчанию `TUR`).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Журнал данных (заполнить по стране вашего варианта)
+> TODO: Выполните запросы в браузере для страны вашего варианта, сохраните фикстуры в `src/lib/fixtures/` и заполните 4 пункта:
+- (а) Какую валюту выбрал `currencyOf` и почему (если валют несколько — какие): ...
+- (б) Что вернул геокодинг на английское название столицы, сколько результатов и какой выбран: ...
+- (в) Есть ли праздники страны в Nager.Date (если 404 — как это показано): ...
+- (г) Есть ли у валюты курс в `currency-api` и какой: ...
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Как запустить
+```bash
+npm install
+npm run dev
+npm test
+npm run build
+```
