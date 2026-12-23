@@ -16,7 +16,7 @@ export async function fetchHolidays(year, cca2) {
     `https://date.nager.at/api/v3/PublicHolidays/${year}/${code}`
   );
 
-  if (res.status === 404) {
+  if (res.status === 404 || res.status === 204) {
     const result = { supported: false, items: [] };
     setCached(key, result, DAY_MS);
     return result;
@@ -26,7 +26,8 @@ export async function fetchHolidays(year, cca2) {
     throw new Error(`Не удалось загрузить праздники (HTTP ${res.status})`);
   }
 
-  const data = await res.json();
+  const text = await res.text();
+  const data = text ? JSON.parse(text) : [];
   const result = {
     supported: true,
     items: Array.isArray(data) ? data : [],
