@@ -5,6 +5,7 @@ import { loadTrip } from "../api/loadTrip.js";
 import { HOME_COUNTRY } from "../config.js";
 import { useTrips } from "../context/TripsContext.jsx";
 import { buildGraph, shortestPath } from "../lib/borders.js";
+import { packingChecklist } from "../lib/packing.js";
 import {
   decodeTrip,
   encodeTrip,
@@ -222,6 +223,18 @@ export default function TripPage() {
             ))}
           </div>
         )}
+      </section>
+
+      <section className="card">
+        <h2>Чек-лист вещей</h2>
+        <ul className="list">
+          {packingChecklist(blocks?.weather?.data?.forecastDays || []).map((item) => (
+            <li key={item.id}>
+              <strong>{item.label}</strong>{" "}
+              <span className="muted">({item.reason})</span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="card">
