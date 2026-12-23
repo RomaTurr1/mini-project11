@@ -1,11 +1,12 @@
 {
-  "name": "temp-trip",
+  "name": "trip-planner",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "test": "vitest run",
     "lint": "oxlint",
     "preview": "vite preview"
   },

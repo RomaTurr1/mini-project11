@@ -1,0 +1,40 @@
+{
+  "cca3": "UZB",
+  "cca2": "UZ",
+  "name": {
+    "common": "Uzbekistan",
+    "official": "Republic of Uzbekistan",
+    "native": {
+      "rus": {
+        "official": "Республика Узбекистан",
+        "common": "Узбекистан"
+      },
+      "uzb": {
+        "official": "O'zbekiston Respublikasi",
+        "common": "O‘zbekiston"
+      }
+    }
+  },
+  "translations": {
+    "rus": {
+      "official": "Республика Узбекистан",
+      "common": "Узбекистан"
+    }
+  },
+  "capital": [
+    "Tashkent"
+  ],
+  "currencies": {
+    "UZS": {
+      "name": "Uzbekistani soʻm",
+      "symbol": "so'm"
+    }
+  },
+  "borders": [
+    "AFG",
+    "KAZ",
+    "KGZ",
+    "TJK",
+    "TKM"
+  ]
+}

@@ -1,16 +1,23 @@
-# React + Vite
+# Планировщик поездки (Мини-проект № 11)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Многостраничное React-приложение для планирования поездки: маршрут по суше из Казахстана, прогноз погоды в столице, государственные праздники на даты поездки, расчёт бюджета в тенге, чек-лист вещей по погоде, сохранение поездок и обмен ссылкой.
 
-Currently, two official plugins are available:
+## Вариант
+- **Номер в журнале:** 6
+- **Страна по умолчанию:** Узбекистан (`UZB`, столица — Tashkent)
+- **Задача варианта:** Чек-лист вещей, зависящий от прогноза (зонт при осадках ≥ 50 %, куртка при t° < 10) — чистая функция `packingChecklist` в `src/lib/packing.js` с тестами.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Журнал данных (Узбекистан — `UZB`)
+Фикстуры сохранены в `src/lib/fixtures/uzb-*.json`:
+- **(а) Валюта (`currencyOf`):** у `UZB` (`cca2: "UZ"`) в `currencies` указана одна валюта `UZS` (`Uzbekistani soʻm`). `currencyOf` выбирает `"UZS"`, так как код начинается с `UZ` и является единственным в списке.
+- **(б) Геокодинг столицы:** запрос `name=Tashkent&count=10` вернул **6 результатов**. Функция `pickCapital` выбрала первый результат с `country_code === "UZ"` и `feature_code === "PPLC"` — `{ name: "Tashkent", lat: 41.26465, lon: 69.21627 }`.
+- **(в) Праздники в Nager.Date:** запрос `/api/v3/PublicHolidays/2027/UZ` вернул статус **204 No Content** (пустое тело). В приложении это обрабатывается как отсутствие календаря праздников для страны (`supported: false`), а пользователю выводится понятное сообщение без падения страницы.
+- **(г) Курс в `currency-api`:** в ответе `kzt.json` (на дату `2026-12-22`) курс `uzs` присутствует: `1 KZT = 26.07507627 UZS` (`rates.uzs = 26.07507627`).
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Как запустить
+```bash
+npm install
+npm run dev
+npm test
+npm run build
+```
