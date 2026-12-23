@@ -28,7 +28,15 @@ async function loadWeatherBranch(country, dates) {
     );
     forecastDays = rawDays.map((day) => ({
       ...day,
-      score: dayScore(day),
+      score: dayScore(
+        {
+          tmax: day.temperature_2m_max,
+          rainProb: day.precipitation_probability_max,
+          sunSec: day.sunshine_duration,
+          windMax: day.wind_speed_10m_max,
+        },
+        "city"
+      ),
     }));
   }
 

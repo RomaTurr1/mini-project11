@@ -1,0 +1,91 @@
+{
+  "results": [
+    {
+      "id": 1512569,
+      "name": "Tashkent",
+      "latitude": 41.26465,
+      "longitude": 69.21627,
+      "elevation": 424,
+      "feature_code": "PPLC",
+      "country_code": "UZ",
+      "admin1_id": 1484839,
+      "timezone": "Asia/Tashkent",
+      "population": 1978028,
+      "country_id": 1512440,
+      "country": "Uzbekistan",
+      "admin1": "Tashkent"
+    },
+    {
+      "id": 8253436,
+      "name": "Tashkent",
+      "latitude": 56.3129,
+      "longitude": 55.4087,
+      "elevation": 161,
+      "feature_code": "PPL",
+      "country_code": "RU",
+      "admin1_id": 578853,
+      "timezone": "Asia/Yekaterinburg",
+      "population": 96,
+      "country_id": 2017370,
+      "country": "Russia",
+      "admin1": "Bashkortostan Republic"
+    },
+    {
+      "id": 1530582,
+      "name": "Tashkentka",
+      "latitude": 55.06122,
+      "longitude": 69.23047,
+      "elevation": 129,
+      "feature_code": "PPL",
+      "country_code": "KZ",
+      "admin1_id": 1519367,
+      "timezone": "Asia/Almaty",
+      "country_id": 1522867,
+      "country": "Kazakhstan",
+      "admin1": "North Kazakhstan"
+    },
+    {
+      "id": 11457191,
+      "name": "Tashkent Khodzha",
+      "latitude": 41.20029,
+      "longitude": 69.23827,
+      "elevation": 391,
+      "feature_code": "AIRF",
+      "country_code": "UZ",
+      "admin1_id": 1484839,
+      "timezone": "Asia/Tashkent",
+      "country_id": 1512440,
+      "country": "Uzbekistan",
+      "admin1": "Tashkent"
+    },
+    {
+      "id": 11457193,
+      "name": "Tashkent Vostochny",
+      "latitude": 41.31247,
+      "longitude": 69.39041,
+      "elevation": 481,
+      "feature_code": "AIRP",
+      "country_code": "UZ",
+      "admin1_id": 1484838,
+      "timezone": "Asia/Tashkent",
+      "country_id": 1512440,
+      "country": "Uzbekistan",
+      "admin1": "Tashkent Region"
+    },
+    {
+      "id": 6301013,
+      "name": "Tashkent International Airport",
+      "latitude": 41.25786,
+      "longitude": 69.28119,
+      "elevation": 431,
+      "feature_code": "AIRP",
+      "country_code": "UZ",
+      "admin1_id": 1484839,
+      "timezone": "Asia/Tashkent",
+      "country_id": 1512440,
+      "country": "Uzbekistan",
+      "admin1": "Tashkent"
+    }
+  ],
+  "generationtime_ms": 0.102947
+}
